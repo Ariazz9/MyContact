@@ -1,0 +1,22 @@
+# Android Studio / IntelliJ
+*.iml
+/.idea
+.gradle
+
+# Kotlin cache
+/.kotlin
+
+# Build output
+/build
+/app/build
+/captures
+
+# NDK/C++ build output
+.externalNativeBuild
+.cxx
+
+# Local properties (SDK path, API Keys, etc.)
+local.properties
+
+# macOS specific
+.DS_Store
